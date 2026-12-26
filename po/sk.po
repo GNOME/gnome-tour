@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-tour master\n"
+"Project-Id-Version: gnome-tour main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-tour/issues/\n"
-"POT-Creation-Date: 2024-08-06 18:32+0000\n"
-"PO-Revision-Date: 2024-09-14 17:46+0200\n"
+"POT-Creation-Date: 2026-10-06 21:00+0000\n"
+"PO-Revision-Date: 2026-12-26 16:11+0100\n"
 "Last-Translator: Jose Riha <jose1711@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -18,43 +18,44 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: data/org.gnome.Tour.desktop.in.in:3 data/org.gnome.Tour.metainfo.xml.in.in:7
-#: src/main.rs:27
+#: data/org.gnome.Tour.desktop.in.in:2 data/org.gnome.Tour.metainfo.xml.in.in:7
+#: src/main.rs:29
 msgid "Tour"
 msgstr "Prehliadka"
 
-#: data/org.gnome.Tour.desktop.in.in:4
+#: data/org.gnome.Tour.desktop.in.in:3
 msgid "Greeter & Tour"
 msgstr "Privítanie a prehliadka"
 
-#: data/org.gnome.Tour.desktop.in.in:9
+#: data/org.gnome.Tour.desktop.in.in:8
 msgid "Gnome;GTK;"
 msgstr "Gnome;GTK;"
 
 #: data/org.gnome.Tour.metainfo.xml.in.in:8
 msgid "GNOME Tour and Greeter"
-msgstr "Prehliadka a privítanie prostredia GNOME"
+msgstr "Prehliadka prostredia GNOME a privítanie"
 
 #: data/org.gnome.Tour.metainfo.xml.in.in:10
 msgid "A guided tour and greeter for GNOME."
-msgstr "Komentovaná prehliadka a privítanie do prostredia GNOME."
+msgstr "Aplikácia vás privíta v prostredí GNOME a prevedie vás jeho funkciami."
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Tour.metainfo.xml.in.in:51
+#: data/org.gnome.Tour.metainfo.xml.in.in:63
+#: data/org.gnome.Tour.metainfo.xml.in.in:65
 msgid "The GNOME Project"
 msgstr "Projekt GNOME"
 
 #: data/resources/ui/paginator.ui:25
 msgid "Previous"
-msgstr "Predchádzajúca"
+msgstr "Predchádzajúca stránka"
 
 #: data/resources/ui/paginator.ui:38
 msgid "Next"
-msgstr "Ďalšia"
+msgstr "Ďalšia stránka"
 
 #: data/resources/ui/paginator.ui:51
 msgid "Start"
-msgstr "Spustiť"
+msgstr "Spustiť prehliadku"
 
 #: data/resources/ui/window.ui:11
 msgid "Let's Begin"
@@ -69,52 +70,44 @@ msgstr "Získajte prehľad"
 msgid ""
 "The overview shows all your apps and windows. Press the Super (Windows) key "
 "to open it."
-msgstr ""
-"Prehľad zobrazuje všetky vaše aplikácie a okná. Stlačením klávesu Super "
-"(Windows) ich otvoríte."
+msgstr "V prehľade uvidíte všetky svoje aplikácie a okná. Otvoríte ho stlačením klávesu Super (Windows)."
 
 #: data/resources/ui/window.ui:24
 msgid "Powerful Search"
-msgstr "Mocné vyhľadávanie"
+msgstr "Výkonné vyhľadávanie"
 
 #: data/resources/ui/window.ui:25
 msgid ""
 "To search, just start typing in the overview. You can use search to launch "
 "apps, find files, perform calculations, and more."
-msgstr ""
-"Pre rýchle hľadanie začnite písať do prehľadu. Pomocou vyhľadávania môžete "
-"spúšťať aplikácie, hľadať súbory, robiť výpočty a ďalšie."
+msgstr "Stačí začať písať v prehľade. Vyhľadávanie vám okrem iného umožní spúšťať aplikácie, hľadať súbory a robiť výpočty."
 
 #: data/resources/ui/window.ui:31
 msgid "Stay Organized With Workspaces"
-msgstr "Udržujte poriadok pomocou pracovných priestorov"
+msgstr "Usporiadajte si okná pomocou pracovných priestorov"
 
 #: data/resources/ui/window.ui:32
 msgid ""
 "Organize your windows by moving them into different workspaces. This can be "
 "done by dragging them in the overview."
-msgstr ""
-"Urobte si poriadok v oknách ich presunutím na rôzne pracovné priestory. To "
-"môžete uskutočniť presunutím myšou v prehľade."
+msgstr "Okná si môžete rozdeliť do viacerých pracovných priestorov. V prehľade stačí okno potiahnuť do požadovaného pracovného priestoru."
 
 #: data/resources/ui/window.ui:38
 msgid "Swipe Up and Down"
-msgstr "Prejdite prstom hore a dole"
+msgstr "Potiahnite troma prstami nahor a nadol"
 
 #: data/resources/ui/window.ui:39
 msgid ""
 "To quickly open the overview with a touchpad, swipe up with three fingers."
-msgstr ""
-"Pre rýchle otvorenie prehľadu pomocou touchpadu prejdite troma prstami nahor."
+msgstr "Prehľad rýchlo otvoríte potiahnutím troma prstami nahor po touchpade."
 
 #: data/resources/ui/window.ui:45
 msgid "Swipe Left and Right"
-msgstr "Prejdite prstom doľava a doprava"
+msgstr "Potiahnite troma prstami doľava a doprava"
 
 #: data/resources/ui/window.ui:46
 msgid "To move between workspaces, swipe three fingers horizontally."
-msgstr ""
-"Pre prechod medzi pracovnými priestormi prejdite troma prstami vodorovne."
+msgstr "Medzi pracovnými priestormi sa prepnete potiahnutím troma prstami doľava alebo doprava po touchpade."
 
 #: data/resources/ui/window.ui:52
 msgid "That's It!"
@@ -122,13 +115,14 @@ msgstr "A to je všetko!"
 
 #: data/resources/ui/window.ui:53
 msgid "To get more advice and tips, see the Help app."
-msgstr "Na získanie viacerých rád a tipov si prezrite aplikáciu Pomocník."
+msgstr "Ďalšie rady a tipy nájdete v aplikácii Pomocník."
 
 #. Translators: The following string is formatted as "Learn about new and essential
 #. features in GNOME 3.36" for example
-#: src/widgets/window.rs:69
+#: src/widgets/window.rs:71
+#, rust-format
 msgid "Learn about the key features in {name} {version}."
-msgstr "Zoznámte sa kľúčovými funkciami prostredia {name} {version}."
+msgstr "Spoznajte hlavné funkcie systému {name} {version}."
 
 #~ msgid "Start the Tour"
 #~ msgstr "Spustenie prehliadky"

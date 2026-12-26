@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: gnome-tour main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-tour/issues/\n"
 "POT-Creation-Date: 2026-10-06 21:00+0000\n"
-"PO-Revision-Date: 2026-12-26 16:11+0100\n"
+"PO-Revision-Date: 2026-12-26 16:42+0100\n"
 "Last-Translator: Jose Riha <jose1711@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -47,15 +47,15 @@ msgstr "Projekt GNOME"
 
 #: data/resources/ui/paginator.ui:25
 msgid "Previous"
-msgstr "Predchádzajúca stránka"
+msgstr "Prejde na predchádzajúcu stránku"
 
 #: data/resources/ui/paginator.ui:38
 msgid "Next"
-msgstr "Ďalšia stránka"
+msgstr "Prejde na ďalšiu stránku"
 
 #: data/resources/ui/paginator.ui:51
 msgid "Start"
-msgstr "Spustiť prehliadku"
+msgstr "Spustí prehliadku"
 
 #: data/resources/ui/window.ui:11
 msgid "Let's Begin"
